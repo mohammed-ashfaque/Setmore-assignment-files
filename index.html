@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setmore Login</title>
+
+  <!-- INTER FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="left">
+
+  <!-- HEADER -->
+  <div class="header-row">
+    <div class="logo">
+      <div class="logo">
+     <img src="Image/Logo 1.png" class="logo-default">
+    <img src="Image/Logo 2.png" class="logo-mobile">
+</div>
+    </div>
+
+    <div class="call-text">
+      <div class="phone-details">
+      <img src="Image/Phone.png" class="phone-icon">
+      <span>Call 24/7</span>
+    </div>
+      <b>1-800-700-8888</b>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="center">
+
+    <!-- STEP 1 -->
+    <div id="step1" class="section active">
+      <h2>Login</h2>
+
+      <div class="social-bottom">
+       <div class="social-middle">
+         <div class="social">
+          <button><img src="Image/Google.png"></button>
+          <button><img src="Image/Apple.png"></button>
+          <button><img src="Image/Microsoft.png"></button>
+         </div>
+
+         <div class="divider">— or —</div>
+
+         <button class="btn light" onclick="navigateTo(2)">Login with email</button>
+       </div>
+
+       <p class="center-text">New user? <span class="link">Create an account</span></p>
+     </div>
+     <div class="phone-term">
+      <div class="first-row">
+        <span>Call 24/7</span> <b>1-800-700-8888</b>
+      </div>
+      <div class="second-row">
+        <p class="center-text">By logging in you agree to <span class="link">Terms & Privacy</span></p>
+      </div>
+
+     </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div id="step2" class="section">
+      <h2>Login with email</h2>
+
+      <div class="form">
+
+        <input type="text" placeholder="Email">
+      <input type="password" placeholder="Password">
+
+      <p class="link">Forgot password?</p>
+
+      </div>
+
+      <div class="social-middle">
+
+      <button class="btn dark" onclick="navigateTo(3)">Login</button>
+
+      <div class="divider">— or —</div>
+
+      <div class="social">
+        <button><img src="Image/Google.png"></button>
+        <button><img src="Image/Apple.png"></button>
+        <button><img src="Image/Microsoft.png"></button>
+      </div>
+
+      <p class="center-text">Don’t have an account? <span class="link">Sign up</span></p>
+    </div>
+
+    <div class="phone-term">
+      <div class="first-row">
+        <span>Call 24/7</span> <b>1-800-700-8888</b>
+      </div>
+      <div class="second-row">
+        <p class="center-text">By logging in you agree to <span class="link">Terms & Privacy</span></p>
+      </div>
+
+     </div>
+
+      </div>
+
+
+    <!-- STEP 3 -->
+    <div id="step3" class="section">
+
+      <div class="verify-cont">
+      <h2>Verify your account</h2>
+      <p class="small">Enter 6-digit code sent to <b>xyz@gmail.com</b></p>
+      </div>
+
+      <div class="social-middle">
+
+      <div class="otp">
+        <input maxlength="1"><input maxlength="1"><input maxlength="1">
+        <input maxlength="1"><input maxlength="1"><input maxlength="1">
+      </div>
+
+      <label class="trust">
+        <input type="checkbox"> Trust this device
+      </label>
+
+      </div>
+      
+      <div class="social-middle">
+
+      
+      <p class="center-text">Didn’t get code? <span class="link">Resend</span></p>
+      <button class="btn dark">Verify</button>
+      
+    </div>
+    <div class="phone-term">
+      <div class="first-row">
+        <span>Call 24/7</span> <b>1-800-700-8888</b>
+      </div>
+      <div class="second-row">
+        <p class="center-text">By logging in you agree to <span class="link">Terms & Privacy</span></p>
+      </div>
+
+     </div>
+        
+      </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+  <p>By logging in, you agree to Terms of Use & Privacy Policy</p>
+  <p>©2025 Setmore. All Rights Reserved.</p>
+</div>
+
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="right">
+  <div class="qr-card">
+    <div class="qr-new">
+      <b>Get the mobile app</b><br>
+      <span>For iOS and Android</span>
+    </div>
+    <img src="Image/Code Image.png">
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
